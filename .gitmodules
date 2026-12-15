@@ -10,3 +10,6 @@
 [submodule "lektor-theme-simple-strap"]
 	path = lektor-theme-simple-strap
 	url = https://github.com/Andrew-Shay/lektor-theme-simple-strap.git
+[submodule "lektor-theme-quire"]
+	path = lektor-theme-quire
+	url = https://github.com/F0liveira/lektor-theme-quire.git
